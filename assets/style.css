@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;font:16px/1.55 system-ui,Arial;color:#18334b}header{background:white;border-bottom:1px solid #dbe4ee}header h1{margin:0}header p{margin:0;color:#60768a}.wrap{max-width:1150px;margin:auto;padding:24px}.layout{display:grid;grid-template-columns:220px 1fr;gap:24px}nav{display:flex;flex-direction:column;gap:8px}nav a{padding:10px 12px;border-radius:9px;background:#e6f3f0;color:#086f65;text-decoration:none}main{background:#fff;padding:25px;border:1px solid #dde6ee;border-radius:16px;min-height:360px}a{color:#007d73}button,.btn{display:inline-block;background:#008477;color:white;border:0;border-radius:9px;padding:10px 16px;text-decoration:none;cursor:pointer}.form{display:grid;gap:15px;max-width:680px}.field{display:grid;gap:5px}.field input:not([type=radio]):not([type=checkbox]),.field select,.field textarea{padding:11px;border:1px solid #bed0da;border-radius:8px;width:100%;font:inherit}.choice{margin-right:18px}.error{color:#b42335;background:#fff0f2;padding:10px;border-radius:7px}.ok{color:#067448;background:#e7f9ee;padding:10px;border-radius:7px}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #dfe7ed;padding:9px;text-align:left}footer{color:#72869a}@media(max-width:700px){.layout{display:block}nav{flex-direction:row;flex-wrap:wrap;margin-bottom:15px}}
+
+/* Form autentikasi Praktikum 11 */
+main form input[type=password],main form input[type=email]{width:100%;max-width:600px;box-sizing:border-box;padding:10px;margin:6px 0 14px;}
+.notice{padding:12px;background:#e8f7f3;border-radius:9px;}
+
+/* Praktikum 12: tampilan daftar artikel API */
+.p12-muted{color:#657b8d}.p12-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}
+.p12-toolbar button{padding:8px 12px}.p12-card{padding:16px;margin:12px 0;border:1px solid #dce8e8;border-radius:13px;background:#fafffe;overflow-wrap:anywhere}
+.p12-card h3{margin:0 0 8px}.p12-card p{white-space:pre-wrap;margin:6px 0}.p12-card small{color:#5f7382}
+.p12-form{display:grid;gap:9px;max-width:670px}.p12-form label{font-weight:600}.p12-form input,.p12-form textarea,.p12-form select{padding:11px 12px;border:1px solid #bfcfd9;border-radius:9px;font:inherit;width:100%;max-width:100%}
+.p12-app hr{border:0;border-top:1px solid #e0e8ef;margin:24px 0}

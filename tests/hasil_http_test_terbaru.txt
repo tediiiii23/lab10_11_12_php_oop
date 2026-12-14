@@ -1,0 +1,21 @@
+LULUS | HTTP 200 | Halaman registrasi
+LULUS | HTTP 200 | Halaman login
+LULUS | HTTP 200 | Password pendek ditolak
+LULUS | HTTP 200 | Email tidak valid ditolak
+LULUS | HTTP 200 | Password konfirmasi tidak sama
+LULUS | HTTP 302 | Dashboard anonim redirect login
+LULUS | HTTP 302 | Profil anonim redirect login
+LULUS | HTTP 302 | Tambah artikel anonim redirect login
+LULUS | HTTP 302 | Hapus barang anonim redirect login
+LULUS | HTTP 404 | Route tidak dikenal 404
+LULUS | HTTP 403 | File module tidak dapat diakses langsung
+LULUS | HTTP 403 | File konfigurasi tidak dapat diakses langsung
+LULUS | HTTP 200 | Session uji user disiapkan
+LULUS | HTTP 200 | Dashboard session user terbuka
+LULUS | HTTP 200 | Profil session user terbuka
+LULUS | HTTP 403 | User ditolak route admin 403
+LULUS | HTTP 200 | Session uji admin disiapkan
+LULUS | HTTP 200 | Admin membuka halaman admin
+LULUS | HTTP 302 | Logout mengalihkan ke login
+LULUS | HTTP 302 | Dashboard setelah logout redirect
+TOTAL 20/20

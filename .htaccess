@@ -1,0 +1,12 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /lab10_php_oop/
+# File internal hanya boleh dijalankan melalui front controller index.php.
+# Mencegah akses langsung /module/dashboard/index.php yang melewati Auth.
+RewriteRule ^(module|class|template|database|tests)/ - [F,L,NC]
+RewriteRule ^config\.php$ - [F,L,NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>

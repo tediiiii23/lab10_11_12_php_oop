@@ -1,0 +1,13 @@
+index.php
+template/sidebar.php
+template/header.php
+assets/style.css
+.htaccess
+api/artikel.php
+assets/js/artikel-api.js
+module/artikel/api-demo.php
+JAWABAN_PEMAHAMAN_P12.md
+README_PRAKTIKUM_12.md
+PANDUAN_TUGAS_P12.md
+DAFTAR_FILE_PATCH.txt
+tests/test_api_p12.php

@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS latihan_oop CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE latihan_oop;
+CREATE TABLE IF NOT EXISTS users (id INT AUTO_INCREMENT PRIMARY KEY,nama VARCHAR(100) NOT NULL,email VARCHAR(120) NOT NULL UNIQUE,password_hash VARCHAR(255) NOT NULL,role VARCHAR(20) NOT NULL DEFAULT 'user');
+CREATE TABLE IF NOT EXISTS kategori (id INT AUTO_INCREMENT PRIMARY KEY,nama VARCHAR(120) NOT NULL UNIQUE);
+CREATE TABLE IF NOT EXISTS artikel (id INT AUTO_INCREMENT PRIMARY KEY,judul VARCHAR(120) NOT NULL,kategori_id INT NULL,status ENUM('draft','terbit') NOT NULL DEFAULT 'draft',tag VARCHAR(200) NOT NULL DEFAULT '',isi TEXT NOT NULL,FOREIGN KEY (kategori_id) REFERENCES kategori(id) ON DELETE SET NULL);
+CREATE TABLE IF NOT EXISTS data_barang (id INT AUTO_INCREMENT PRIMARY KEY,nama VARCHAR(120) NOT NULL,kategori VARCHAR(50) NOT NULL,harga_beli INT NOT NULL,harga_jual INT NOT NULL,stok INT NOT NULL);
+INSERT INTO kategori(nama) SELECT 'Teknologi' WHERE NOT EXISTS(SELECT 1 FROM kategori WHERE nama='Teknologi');
+INSERT INTO kategori(nama) SELECT 'Pendidikan' WHERE NOT EXISTS(SELECT 1 FROM kategori WHERE nama='Pendidikan');
+INSERT INTO data_barang(nama,kategori,harga_beli,harga_jual,stok) SELECT 'HP Samsung Android','Elektronik',2000000,2400000,5 WHERE NOT EXISTS(SELECT 1 FROM data_barang WHERE nama='HP Samsung Android');
+INSERT INTO data_barang(nama,kategori,harga_beli,harga_jual,stok) SELECT 'HP Xiaomi Android','Elektronik',1000000,1400000,5 WHERE NOT EXISTS(SELECT 1 FROM data_barang WHERE nama='HP Xiaomi Android');
+INSERT INTO data_barang(nama,kategori,harga_beli,harga_jual,stok) SELECT 'HP OPPO Android','Elektronik',1800000,2300000,5 WHERE NOT EXISTS(SELECT 1 FROM data_barang WHERE nama='HP OPPO Android');
